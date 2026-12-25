@@ -1,0 +1,8 @@
+# Request (what the customer asks)
+string destination
+float32 distance_m
+---
+# Response (what the shop answers)
+bool accepted
+string message
+int32 queue_length

@@ -1,0 +1,11 @@
+# Goal (sent once at the start)
+string destination
+float32 distance_m
+---
+# Result (sent once at the end)
+bool success
+string message
+---
+# Feedback (sent many times during the job)
+float32 distance_remaining_m
+float32 percent_complete
